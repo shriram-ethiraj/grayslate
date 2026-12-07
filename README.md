@@ -35,7 +35,7 @@
 
 Grayslate is the window you keep open next to your main editor. Paste an API response. Explore a huge CSV. Transform text or capture a thought. Grayslate recognizes your content, suggests relevant transformations, and automatically names and saves each slate—so you can find it again whenever you need it.
 
-> Grayslate is moving to GPUI. [Follow the migration and share feedback](https://github.com/shriram-ethiraj/grayslate/issues/NN).
+> Grayslate is moving to GPUI. [Follow the migration and share feedback](https://github.com/shriram-ethiraj/grayslate/issues/62).
 
 ## What it does
 
