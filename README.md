@@ -35,6 +35,8 @@
 
 Grayslate is the window you keep open next to your main editor. Paste an API response. Explore a huge CSV. Transform text or capture a thought. Grayslate recognizes your content, suggests relevant transformations, and automatically names and saves each slate—so you can find it again whenever you need it.
 
+> Grayslate is moving to GPUI. [Follow the migration and share feedback](https://github.com/shriram-ethiraj/grayslate/issues/NN).
+
 ## What it does
 
 **Transform text without a website.** Grayslate detects the current document or selection and puts transformations matching its content type first. Formatting JSON, decoding Base64, converting CSV to JSON, hashing a string, and more are a keystroke away, and everything runs on your machine. There are 80+ built-in transformations; a sample is [below](#transformations).
